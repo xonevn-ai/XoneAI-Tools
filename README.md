@@ -690,7 +690,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## Links
 
-- [XoneAI Documentation](https://docs.xone.ai)
+- [XoneAI Documentation](https://docs.ai.xone.vn)
 - [XoneAI Agents](https://github.com/XoneVN-AI/XoneAI)
 - [PyPI](https://pypi.org/project/xoneai-tools/)
 - [GitHub](https://github.com/XoneVN-AI/XoneAI-Tools)

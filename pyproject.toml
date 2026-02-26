@@ -1,6 +1,6 @@
 [project]
 name = "xoneai-tools"
-version = "0.0.1"
+version = "0.0.2"
 description = "Extended tools for XoneAI Agents"
 authors = [
     {name = "Daniel Do"}
@@ -38,9 +38,9 @@ wordpress = [
 ]
 
 [project.urls]
-Homepage = "https://docs.xone.ai"
+Homepage = "https://docs.ai.xone.vn"
 Repository = "https://github.com/XoneVNAI/XoneAI-Tools"
-Documentation = "https://docs.xone.ai/tools"
+Documentation = "https://docs.ai.xone.vn/tools"
 Issues = "https://github.com/XoneVNAI/XoneAI-Tools/issues"
 
 [build-system]
